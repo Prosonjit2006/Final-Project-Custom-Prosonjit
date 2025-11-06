@@ -17,6 +17,13 @@
       referrerpolicy="no-referrer"
     />
 
+    <!-- swiper js -->
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+
+
     <!-- local css link -->
     <link rel="stylesheet" href="./css/style.css" />
 
@@ -28,8 +35,8 @@
     <!-- header part -->
     <header>
       <!-- navbar part -->
-      <div class="navbar">
-        <div class="container">
+      <div class="navbar" id="navtogglar">
+        <div class="container-2">
           <nav>
           <div class="navbar-brand">
             <div class="logo">
@@ -47,8 +54,9 @@
               <li><a href="#"> Philosophy </a></li>
               <li><a href="#"> Asset Classes </a></li>
               <li><a href="#"> About Us </a></li>
-              <li><a href="#"> Contact Us </a></li>
+              
             </ul>
+            <a href="#" class="btn nav-btn"> Contact Us </a>
            </div>
            </nav>
         </div>
@@ -58,21 +66,321 @@
 
     <!-- main part -->
     <main>
+<!-- banner part -->
+      <section class="banner">
+        <div class="container">
+          <div class="banner-content">
+            <h1>
+              Beacon One Capital <span>Where Vision Meets Opportunity.</span>
+            </h1>
+            <p>At Beacon One Capital, we don’t just invest in properties—we transform them. From breathing new life into rundown spaces to building cutting-edge developments, we turn underutilized assets into dynamic centers for business and community growth. We’re not just revitalizing properties—we’re fueling the local economy, creating jobs, and helping communities thrive.
+</p>
+
+  <a href="#" class="btn">Contact Us</a>
+          </div>
+          <div class="hero-2">
+            <img src="./img/hero-bg-2.png" alt="hero">
+          </div>
+        </div>
+      </section>
+
+      <!-- property part -->
+      <section class="property section-padding">
+        <div class="container-3">
+          <div class="row">
+            <div class="col col-50">
+              <h2>Unlock the potential of your property.</h2>
+              <figure>
+                <img src="./img/property/1.png" alt="property 1">
+              </figure>
+            </div>
+            <div class="col col-50">
+              <figure>
+                <img src="./img/property/2.png" alt="property 2">
+              </figure>
+              <p>At Beacon One Capital, we’re more than just investors—we’re community builders. Over the years, we’ve focused on creating spaces where businesses can flourish and communities can grow. Our projects span the Northeast, Midwest, and Southeast, where we work hand-in-hand with local businesses, contractors, and investors to transform properties and shape the future of commercial real estate.</p>
+              <a href="#" class="btn">Get in touch today!</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- built part -->
+      <section class="built section-padding">
+        <div class="container">
+          <h2>Let’s build  <span>something extraordinary together.</span> </h2>
+          <!-- row 1 -->
+          <div class="row">
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <figure>
+                <img src="./img/built/1.png" alt="house">
+              </figure>
+            </div>
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <div class="data-box">
+                <h3>Lorem Ipsum is</h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text</p>
+
+              <a href="#" class="my-btn">Contact us <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="col col-25 col-lg-50 col-xs-100 ">
+              <figure>
+                <img src="./img/built/2.png" alt="house">
+              </figure>
+            </div>
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <div class="data-box-2">
+                <h3>Lorem Ipsum is</h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text</p>
+
+              <a href="#" class="my-btn-2">Contact us <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+          <!-- row 2 -->
+          <div class="row">
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <figure>
+                <img src="./img/built/4.png" alt="house">
+              </figure>
+            </div>
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <div class="data-box">
+                <h3>Lorem Ipsum is</h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text</p>
+
+              <a href="#" class="my-btn">Contact us <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <figure>
+                <img src="./img/built/3.png" alt="house">
+              </figure>
+            </div>
+            <div class="col col-25 col-lg-50 col-xs-100">
+              <div class="data-box-2">
+                <h3>Lorem Ipsum is</h3>
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text</p>
+
+              <a href="#" class="my-btn-2">Contact us <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<!-- Testimonials problem -->
+
+      <section class="Testimonials section-padding">
+        <div class="container-3">
+          <p class="sub-headding">Testimonials</p>
+          <h2>What people say about Us</h2>
+           
+          <div class="slider-wrapper">
+            <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <!-- slide 1 -->
+      <div class="swiper-slide">
+        <figure>
+        <img src="./img/testimonial/1.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/2.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/3.png" alt="peoples">
+      </figure>
+       <figure>
+        <img src="./img/testimonial/4.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/5.png" alt="peoples">
+      </figure>
+    </div>
+    <!-- slide 2 -->
+      <div class="swiper-slide">
+        <figure>
+        <img src="./img/testimonial/1.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/2.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/3.png" alt="peoples">
+      </figure>
+       <figure>
+        <img src="./img/testimonial/4.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/5.png" alt="peoples">
+      </figure>
+    </div>
+     <!-- slide 3 -->
+      <div class="swiper-slide">
+        <figure>
+        <img src="./img/testimonial/1.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/2.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/3.png" alt="peoples">
+      </figure>
+       <figure>
+        <img src="./img/testimonial/4.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/5.png" alt="peoples">
+      </figure>
+    </div>
+     <!-- slide 4 -->
+      <div class="swiper-slide">
+        <figure>
+        <img src="./img/testimonial/1.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/2.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/3.png" alt="peoples">
+      </figure>
+       <figure>
+        <img src="./img/testimonial/4.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/5.png" alt="peoples">
+      </figure>
+    </div>
+     <!-- slide 5 -->
+      <div class="swiper-slide">
+        <figure>
+        <img src="./img/testimonial/1.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/2.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/3.png" alt="peoples">
+      </figure>
+       <figure>
+        <img src="./img/testimonial/4.png" alt="peoples">
+      </figure>
+      <figure>
+        <img src="./img/testimonial/5.png" alt="peoples">
+      </figure>
+    </div>
+      
+    </div>
+    <button class="slider-btn slider-btn-left swiper-button-prev">
+      <i class="fa-solid fa-angle-left"></i>
+    </button>
+    <button class="slider-btn slider-btn-right swiper-button-next">
+      <i class="fa-solid fa-angle-right"></i>
+    </button>
+  </div>
+          </div>
+
+          <p class="slider-data">I was planning on doing a DIY project at home since i had more time now adays and didn't want people visiting my home for health concerns. C-Line experts ordered the materials, walked my step by step on what to do. whenever i got stuck, i just did the Quick call and an expert helped me solve that issue in minutes! I saved $2400 on my project and learned a new skill!</p>
+          <h4>Rita Brown</h4>
+          <p>VP Marketing at Bowl</p>
+        </div>
+      </section>
+
+
+
+<!-- get in touch -->
+ <section class="contact">
+  <div class="contact-container">
+    <h2>Get In touch with us</h2>
+    <figure>
+      <img src="./img/arrow.png" alt="arrow">
+    </figure>
+    <a href="#" class="contact-btn">Contact Us</a>
+  </div>
+
+ </section>
+
+
+
+
+
+
+
+
+
+
 
     </main>
 
     <!-- footer part -->
     <footer>
+      <div class="footer">
+        <div class="container-2">
+          <div class="row">
+            <div class="col col-25 col-sd-50">
+              <figure>
+                <a href="#"><img src="./img/footer-logo.png" alt="logo"></a>
+              </figure>
+            </div>
+            <div class="col col-25 col-sd-50">
+              <h4>Quick Links</h4>
+              <ul class="footer-links">
+                <li><a href="#">Philosophy</a></li>
+                <li><a href="#">Asset Classes</a></li>
+                <li><a href="#">About US</a></li>
+                <li><a href="#">Contact Us</a></li>
+              </ul>
+            </div>
+            <div class="col col-25 col-sd-50 col-xs-100">
+              <h4>Additional Links</h4>
+              <ul class="footer-links">
+                <li><a href="#">Terms of Use </a></li>
+                <li><a href="#">Privacy Policy </a></li>
+                <li><a href="#">Terms and Conditions</a></li>
+                
+              </ul>
+            </div>
+            <div class="col col-25 col-sd-50 col-xs-100">
+              <h4>Subscribe Our Newsletter</h4>
+              <div class="newslatter">
+                <form >
+                  <input type="email" placeholder="Enter Your Email">
+                </form>
+                <a href="#" class="newslatter-icon"><i class="fa-brands fa-telegram" style="color: #AA6AAA;"></i></a>
+              </div>
+              <ul class="icons">
+                <li class="icon-bg"><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                <li class="icon-bg"><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                <li class="icon-bg"><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                <li class="icon-bg"><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+              </ul>
+            </div>
+          </div>
+          
+
+        </div>
+        <hr>
+        <div class="footer-end"><p>© 2024 <a href="#">Beacon</a> One Capital. All Rights Reserved. </p></div>
+      </div>
 
     </footer>
 
 
 
-
-
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+    var swiper = new Swiper(".mySwiper", {
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
     
     <!-- j Quarry js link -->
-     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+     <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> -->
 
     <!-- local js link -->
      <script src="./js/app.js"></script>
